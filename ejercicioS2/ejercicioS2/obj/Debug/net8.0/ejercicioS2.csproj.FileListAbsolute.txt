@@ -1,0 +1,14 @@
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/bin/Debug/net8.0/ejercicioS2
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/bin/Debug/net8.0/ejercicioS2.deps.json
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/bin/Debug/net8.0/ejercicioS2.runtimeconfig.json
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/bin/Debug/net8.0/ejercicioS2.dll
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/bin/Debug/net8.0/ejercicioS2.pdb
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.GeneratedMSBuildEditorConfig.editorconfig
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.AssemblyInfoInputs.cache
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.AssemblyInfo.cs
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.csproj.CoreCompileInputs.cache
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.dll
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/refint/ejercicioS2.dll
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.pdb
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ejercicioS2.genruntimeconfig.cache
+/home/oscarluiis/Documents/Programacion Web/ejercicioS2/ejercicioS2/obj/Debug/net8.0/ref/ejercicioS2.dll
